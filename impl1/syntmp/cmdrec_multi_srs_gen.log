@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe  -link  -top  blink_dois_contadores  -multisrs  "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synwork\ledC_impl1_comp.srs"  -osyn  "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synwork\ledC_impl1_mult.srs"  -log  "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synlog\ledC_impl1_multi_srs_gen.srr" 
+relcom:..\..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe -link -top blink_dois_contadores -multisrs "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synwork\ledC_impl1_comp.srs" -osyn "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synwork\ledC_impl1_mult.srs" -log "C:\Users\ResTIC16\Documents\aula placa fpga\blink_VHDL\impl1\synlog\ledC_impl1_multi_srs_gen.srr"
+rc:0 success:1 runtime:1
+file:..\synwork\ledc_impl1_comp.srs|io:i|time:1757426173|size:2822|exec:0|csum:0A5847DD566B48DA41A47AC054EEEB30
+file:..\synwork\ledc_impl1_mult.srs|io:o|time:1757426174|size:2543|exec:0|csum:
+file:..\synlog\ledc_impl1_multi_srs_gen.srr|io:o|time:1757426174|size:1040|exec:0|csum:
+file:..\..\..\..\..\..\..\lscc\diamond\3.14\synpbase\bin64\syn_nfilter.exe|io:i|time:1727134362|size:10549248|exec:1|csum:D91EA53737F6BC51A484A15DD0EB29F5

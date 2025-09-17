@@ -1,0 +1,2 @@
+@W: FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. 
+@W: MT529 :"c:\users\restic16\documents\aulafpga\aula_09092025\aula_contador_6bits\arquivos\contador_6bits.vhd":32:8:32:9|Found inferred clock blink_dois_contadores|clk which controls 38 sequential elements including led_reg. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 

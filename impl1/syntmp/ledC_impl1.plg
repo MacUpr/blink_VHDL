@@ -1,0 +1,8 @@
+@P:  Worst Slack : 1.555
+@P:  blink_dois_contadores|clk - Estimated Frequency : 290.3 MHz
+@P:  blink_dois_contadores|clk - Requested Frequency : 200.0 MHz
+@P:  blink_dois_contadores|clk - Estimated Period : 3.445
+@P:  blink_dois_contadores|clk - Requested Period : 5.000
+@P:  blink_dois_contadores|clk - Slack : 1.555
+@P:  Total Area : 11.0
+@P:  CPU Time : 0h:00m:04s

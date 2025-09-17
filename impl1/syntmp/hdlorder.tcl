@@ -1,0 +1,1 @@
+project -fileorder "C:/lscc/diamond/3.14/cae_library/synthesis/vhdl/ecp5u.vhd" "C:/Users/ResTIC16/Documents/aulafpga/Aula_09092025/Aula_Contador_6bits/Arquivos/Contador_6bits.vhd" 
